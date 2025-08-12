@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaSpice — Product Landing</title>
+  <meta name="description" content="Animated landing page with sticky CTA and benefit sections.">
+  <style>
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#0b1220;color:#e5e7eb}
+    .nav{position:sticky;top:0;background:rgba(10,14,25,.8);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #1f2837}
+    .btn{background:linear-gradient(90deg,#22d3ee,#a78bfa);padding:10px 14px;border-radius:10px;color:#0b1220;font-weight:800;text-decoration:none}
+    .hero{min-height:78vh;display:grid;place-items:center;text-align:center;background:radial-gradient(70% 50% at 50% 30%,#111a2c,transparent)}
+    .hero h1{font-size:clamp(32px,5vw,56px);margin:0 0 8px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;max-width:1080px;margin:0 auto;padding:24px}
+    .card{background:#0f172a;border:1px solid #1f2837;border-radius:16px;padding:16px}
+    .footer{color:#9ca3af;text-align:center;padding:28px}
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <strong>NovaSpice</strong>
+    <a href="#buy" class="btn">Buy Now</a>
+  </div>
+  <section class="hero">
+    <div>
+      <h1>Turn Everyday Meals Into Magic</h1>
+      <p>Premium spice blends. Fresher. Brighter. Better.</p>
+      <a class="btn" href="#buy">Get Started</a>
+    </div>
+  </section>
+  <section class="grid">
+    <div class="card"><h3>Freshly Ground</h3><p>We grind small‑batch to lock in aroma.</p></div>
+    <div class="card"><h3>Chef‑Tested</h3><p>Balanced blends used in real kitchens.</p></div>
+    <div class="card"><h3>Fast Shipping</h3><p>From our roastery to your door.</p></div>
+  </section>
+  <section id="buy" class="grid">
+    <div class="card"><h3>Starter Set</h3><p>5 bestsellers</p><a class="btn" href="#">Add to Cart</a></div>
+    <div class="card"><h3>Regional Box</h3><p>Bengal flavors</p><a class="btn" href="#">Add to Cart</a></div>
+  </section>
+  <footer class="footer">© 2025 NovaSpice — Landing Template</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhansiri Restaurant — Authentic Bengali Cuisine</title>
+  <meta name="description" content="Dhansiri — warm spices, bold flavors. View menu, book a table, or order online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--tan:#f3e7d3;--paper:#fff7ed;--ink:#1f2937;--brand:#ea580c;--brand2:#f59e0b}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,var(--tan),#fff);color:var(--ink)}
+    header{position:sticky;top:0;background:rgba(255,255,255,.8);backdrop-filter:blur(10px);border-bottom:1px solid #f1f1f1;z-index:20}
+    nav{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 16px}
+    nav a{margin-left:12px;color:#5b5b5b;text-decoration:none}
+    nav .cta{background:linear-gradient(90deg,var(--brand),var(--brand2));color:white;padding:10px 14px;border-radius:10px;font-weight:800}
+    .hero{min-height:72vh;display:grid;place-items:center;text-align:center;background:radial-gradient(80% 60% at 50% 30%,#fff7ed,transparent)}
+    .hero h1{font-size:clamp(32px,6vw,64px);margin:0 0 10px;color:#8a3b11}
+    .hero p{margin:0 0 18px;color:#5f370e}
+    .btn{display:inline-block;background:linear-gradient(90deg,var(--brand),var(--brand2));color:#fff;padding:12px 18px;border-radius:12px;font-weight:800;text-decoration:none}
+    .section{max-width:1080px;margin:0 auto;padding:40px 16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .card{background:var(--paper);border:1px solid #f0d7bd;padding:16px;border-radius:16px}
+    .card h3{margin:0 0 6px}
+    .price{color:#9a3412;font-weight:800}
+    .footer{padding:40px 16px;text-align:center;color:#6b7280}
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div><strong>Dhansiri</strong></div>
+    <div>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a class="cta" href="#reserve">Make a Reservation</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Warm Spices. Bold Flavors.</h1>
+    <p>Family recipes, slow-cooked curries, and fresh tandoor breads.</p>
+    <a class="btn" href="#menu">View Menu</a>
+  </div>
+</section>
+
+<section id="menu" class="section">
+  <h2>Our Menu</h2>
+  <div class="grid">
+    <div class="card"><h3>Beef Haleem</h3><p>Slow-cooked lentils with spiced beef.</p><div class="price">$9.99</div></div>
+    <div class="card"><h3>Chotpoti</h3><p>Tangy chickpeas, tamarind, herbs.</p><div class="price">$9.99</div></div>
+    <div class="card"><h3>Chicken Shingara</h3><p>Golden pastry with savory chicken.</p><div class="price">$6.99</div></div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Dhansiri brings the warmth of Bengali kitchens to your table. Our chefs grind spices in‑house and simmer gravies for hours to build depth and aroma.</p>
+</section>
+
+<section id="reserve" class="section">
+  <h2>Reservations</h2>
+  <form action="https://formsubmit.co/you@example.com" method="POST" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">
+    <input name="name" placeholder="Name" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <input name="datetime" type="datetime-local" required>
+    <input name="party" type="number" min="1" value="2" required>
+    <button class="btn" type="submit">Request Table</button>
+  </form>
+  <div style="margin-top:10px">
+    <a class="btn" href="#" style="background:#111;color:#fff">Order on DoorDash</a>
+    <a class="btn" href="#" style="background:#0f766e">Order on Uber Eats</a>
+  </div>
+</section>
+
+<footer class="footer">© 2025 Dhansiri — Restaurant Template</footer>
+</body>
+</html>
